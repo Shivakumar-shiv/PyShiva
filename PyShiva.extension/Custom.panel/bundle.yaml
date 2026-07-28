@@ -1,0 +1,11 @@
+layout:
+  - Open Views
+  - Create export Set
+  - Duplicate Views & Rename
+  - Export PNG
+  - Hide or Unhide Anotations
+  - Links
+  - Reset
+
+# P.S.   bundle.yaml file is used for ordering and hiding buttons and bundles.
+# P.S.S. The order will be applied correctly after restarting Revit

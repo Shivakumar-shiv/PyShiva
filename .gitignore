@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.pyRevitVersion
+bin/
+obj/
+*.rvt
+*.rte
+.vs/

@@ -1,0 +1,5 @@
+{
+  "title": "Toggle Annotations",
+  "tooltip": "Hide or show all annotation categories in the active view.",
+  "context": "doc"
+}

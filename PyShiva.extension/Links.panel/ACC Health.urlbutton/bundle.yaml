@@ -1,0 +1,13 @@
+#Title
+title: ACC Helth
+
+
+# bundle tooltip
+tooltip: "Check the health of ACC Services.\n
+          -Run"
+
+hyperlink: "https://health.autodesk.com/"
+
+
+# bundle author
+author: "Shiva\nLast updated: 09/10/2025"
